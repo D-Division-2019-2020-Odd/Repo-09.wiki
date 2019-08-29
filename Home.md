@@ -75,3 +75,5 @@ handle all the various box types and sizes without adjustment. We decided to des
 one type of paper-clip box for this reason. Because of the boxes’ similar shape,
 interchangeable parts on the mechanisms can be designed to tailor them to the different
 boxes. We chose to design the machine for the most common box.
+
+
