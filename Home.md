@@ -172,4 +172,4 @@ Having decided which mechanisms to use for each stage, we synthesized them
 primarily through graphical means, using Pro/ENGINEER and SolidWorks. In the
 following pages, we will detail the results we achieved and the final mechanisms we
 designed for each stage. After the design results for each stage are laid out, the entire
-machine will be shown.
+machine will be shown
