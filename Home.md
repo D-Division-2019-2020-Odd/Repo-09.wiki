@@ -65,7 +65,10 @@ specifically, it will detail how we broke the process down into several discrete
 and required motions and designed our machine accordingly.
 
 
-## Folding Operations / Required Motions
+## STEPS OF OUR DESIGN
+
+
+
 
 Unlike the simpler boxes processed by existing automated packaging machines,
 our boxes require complex folds and several different types of folds. The complexity and
@@ -76,4 +79,97 @@ one type of paper-clip box for this reason. Because of the boxes’ similar shap
 interchangeable parts on the mechanisms can be designed to tailor them to the different
 boxes. We chose to design the machine for the most common box.
 
+In order to clearly define the structure of our machine’s process, we decided to
+break the entire process into four “stages.” The purpose of the distinction is to help our
+team isolate each required function and design its respective solution in the most
+appropriate way. When we defined the four stages, we set the goal of designing one
 
+15
+mechanism to handle each stage. When all four mechanisms were designed, we
+integrated them all into one machine.
+
+ 
+## Stage 1 – The Initial Fold
+
+Our team defines the initial folding operation (fold 1 in Table 1) as stage 1. The
+initial folding operation is the transformation of the paper-clip box from the flat, 2-D
+state in which the factory receives it to an open, 3-D position. This initial 90-degree fold
+must be made before the subsequent stages can take place.
+The stage 1 mechanism has four necessary functions. They are:
+1) To receive the unfolded box from an outside mechanism such as a friction feeder.
+2) To support the box in an upright position while it is being manipulated.
+3) To unfold the box from its flat position to a 3-D configuration.
+4) To hold the 3-D box in place after the stage 1 manipulation so that the stage 2
+mechanism can fold the bottom tabs.
+
+## Stage 2 – Folding the Bottom Tabs
+
+The stage 2 mechanism has two required functions. They are:
+1) To fold the four bottom tabs of the box.
+2) To clear the area below the box after folding the bottom tabs so that it can drop
+down to the conveyor for transportation to stages 3 and 4.
+The stage 2 mechanism must be capable of three linear motions, one for each of the side
+tabs and one for the back tab. It must also be capable of a circular motion which will
+manipulate the bottom front tab into its locked position. Aiming for simplicity of design,
+we wanted to design a solution for stage 2 with as few mechanisms and motors as
+possible.
+A solution to the linear motion is possible using linear actuated pneumatic
+cylinders, but each cylinder would require its own supply and timing device. Some
+
+18
+graphical synthesis and link length calculations proved that all four motions could be
+accomplished by one crank-slider linkage driven by either a step motor or a low-speed
+motor with an activation / deactivation switch.
+We assigned lengths of 30 mm and 70 mm for the crank and coupler respectively.
+The lengths of the other two links that connect the side folding sliders must be calculated
+so that they don’t come into effect until after the back tab has been folded.
+
+## STAGE 3  - Paper-Clip Loading
+
+The stage 3 mechanism has three necessary functions. They are:
+1) To secure the box under the loading funnel and the stage 4 mechanism.
+2) To load 100 paper-clips into the box
+3) To apply vibration to the box to settle the paper-clips
+The required motions of the stage 3 mechanism are the vertical motion of the
+loading funnel. The funnel, which is situated directly above the box when it is secured
+between the inclined planes, moves vertically down until its end fits inside the box.
+Springs which attach to the sides of the mold made up of the inclined planes are used to
+apply vibration to the box. The vibration serves to settle the clips as they are loaded into
+
+the box for an even arrangement which allows the top to be shut easily. Finally, the front-
+side of the mold which contains the box in its stage 3 position must open to allow the box
+
+to move on after the stage 4 mechanism folds the top tabs of the box. In all, there are
+three required motions. They are:
+1) The vertical motion of the loading funnel.
+2) The vibration of the springs.
+3) The opening / closing of the front gate.
+These motions each warrant their own solution since they are actually separate
+mechanisms.
+
+
+
+##  STAGES 4   – Folding the Top Tabs
+ mechanism has one required f It is:
+1) To fold the top tabs of the box.
+Even though there is only one function required of the stage 4 mechanism, its required
+motions proved to be somewhat complex. The required motions are:
+1) Linear Motion
+2) Guided Circular Motion
+The symmetrical side tabs require the same type of motion as the symmetrical side tabs
+on the bottom of the box. These motions are easy to achieve with a mechanism similar to
+the one used in stage 2. The top back tab required circular motion like the interlocking
+
+21
+bottom tab, but this time the folding operation is more complex. The creased portion of
+the top back tab must fit between the front side of the box and the front-most sides of the
+folded top symmetrical side tabs. A hook mechanism similar to the one used in stage 2 is
+necessary, except the creased portion of the top back tab must be guided into place
+
+
+## Chapter 4 - Results
+Having decided which mechanisms to use for each stage, we synthesized them
+primarily through graphical means, using Pro/ENGINEER and SolidWorks. In the
+following pages, we will detail the results we achieved and the final mechanisms we
+designed for each stage. After the design results for each stage are laid out, the entire
+machine will be shown.
