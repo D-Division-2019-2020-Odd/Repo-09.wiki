@@ -1,9 +1,20 @@
 # ENGINEERING EXPLORATION
 
 #  D DIVISION (GROUP NUMBER-9)
+## GROUP MEMBERS-
+
+### 1)SHASHANK DESHPANDE
+### 2)GOUTAM M
+### 3)RAMESH P
+### 4)DILAWAR C
+
+# PLASTIC WRAPPING MACHINE
 
 
-### PLASTIC WRAPPING MACHINE
+
+##[plastic wrapping machine ]
+(https://youtu.be/TbeDCb393Dc)
+ 
 
 The manufacturing industry is planning to automate the process of wrapping the end product with a machine.Typically wrapping is done with plastic sheets.
 
