@@ -10,10 +10,7 @@
 
 # PLASTIC WRAPPING MACHINE
 
-
-
-##[plastic wrapping machine ]
-(https://youtu.be/TbeDCb393Dc)
+### NEED STATEMENT:
  
 
 The manufacturing industry is planning to automate the process of wrapping the end product with a machine.Typically wrapping is done with plastic sheets.
@@ -63,8 +60,7 @@ process is broken down and analyzed on a process flow diagram, it’s easy to di
 the whole operation is just a combination of two folding methods, hook and plow. Hook
 folding is the simple process of using hooks, usually attached above the conveyor system,
 to catch on flaps of an unfolded box and force them in the opposite direction from which
-the stock is fed. This folding technique is commonly used to fold smaller flaps and flaps
-that interlock to keep the box held in place. The second technique, plow folding, is a
+the stock is fed. Th the box held in place. The second technique, plow folding, is a
 process in which flaps are fed into a ramp and forced in the opposing direction. In this
 process the box needs to be held in place. This is done by plow shoes. This technique of
 box folding is usually reserved for large sections of the unfolded cardboard box or
@@ -176,12 +172,8 @@ the one used in stage 2. The top back tab required circular motion like the inte
 bottom tab, but this time the folding operation is more complex. The creased portion of
 the top back tab must fit between the front side of the box and the front-most sides of the
 folded top symmetrical side tabs. A hook mechanism similar to the one used in stage 2 is
-necessary, except the creased portion of the top back tab must be guided into place
+necessary, except the creased portion of the top back tab must be guided into placeis folding technique is commonly used to fold smaller flaps and flaps
+that interlock to keep
 
 
-## Chapter 4 - Results
-Having decided which mechanisms to use for each stage, we synthesized them
-primarily through graphical means, using Pro/ENGINEER and SolidWorks. In the
-following pages, we will detail the results we achieved and the final mechanisms we
-designed for each stage. After the design results for each stage are laid out, the entire
-machine will be shown
+
