@@ -14,3 +14,6 @@ breakthrough for packaging/loading because it doesn’t require the aid of a hum
 point during the packaging phase and because of its relatively small size.Thereafter we have took
 the task of creating a plastic wrapping machine which would reduce the work of humans and exhibits
 efficiency in industrial work.
+
+### BASIC PLASTIC WRAPPER FOR REFERENCE
+![plastic wrapper](https://upload.wikimedia.org/wikipedia/commons/0/0a/Pallet_wrapper.jpg)
