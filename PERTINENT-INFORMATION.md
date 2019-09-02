@@ -17,3 +17,9 @@ efficiency in industrial work.
 
 ### BASIC PLASTIC WRAPPER FOR REFERENCE
 ![plastic wrapper](https://upload.wikimedia.org/wikipedia/commons/0/0a/Pallet_wrapper.jpg)
+
+
+
+
+
+[plastic wrapping machine](https://youtu.be/TbeDCb393Dc)
