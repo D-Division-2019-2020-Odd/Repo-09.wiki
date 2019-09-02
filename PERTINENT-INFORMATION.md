@@ -48,3 +48,17 @@ efficiency in industrial work.
 
 
 [plastic wrapping machine](https://youtu.be/TbeDCb393Dc)
+
+
+
+
+## METHODOLOGY AND DESIGN DESCRIPTION-
+
+
+
+This section of our report explains the detailed structure of our project. More
+specifically, it will detail how we broke the process down into several discrete operations
+and required motions and designed our machine accordingly.
+
+
+
