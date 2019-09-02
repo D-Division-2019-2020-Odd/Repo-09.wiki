@@ -58,6 +58,11 @@ sections that need to be folded over each other.
 
 
 
+## REFERENCES-
+1. Norton, Robert L., Design of Machinery, McGraw Hill, 3rd Edition, 2005
+
+
+
 
 
 
