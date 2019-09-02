@@ -15,7 +15,32 @@ point during the packaging phase and because of its relatively small size.Therea
 the task of creating a plastic wrapping machine which would reduce the work of humans and exhibits
 efficiency in industrial work.
 
-### BASIC PLASTIC WRAPPER FOR REFERENCE
+
+
+
+### BASIC PLASTIC WRAPPING MACHINE FOR REFERENCE-
+
+
+
+
+
+
+
+
+
+
+
+![PLASTIC WRAPPER](https://venuspack.com.au/wp-content/uploads/2016/06/venus-541-cling-film-wrapper-300x300.jpg)
+
+
+
+
+
+
+
+
+
+### LARGE SCALE PLASTIC WRAPPER FOR REFERENCE
 ![plastic wrapper](https://upload.wikimedia.org/wikipedia/commons/0/0a/Pallet_wrapper.jpg)
 
 
