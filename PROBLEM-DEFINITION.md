@@ -1,0 +1,73 @@
+# CLIENT-DESIGNER INTERACTION
+
+## DESIGNERS-
+1)SHASHANK DESHPANDE
+
+2)RAMESH P
+
+3)GOUTAM M
+
+4)DILAWAR C
+
+## CLIENTS-
+RADHIKA A
+
+
+
+
+## USERS-
+
+
+
+
+
+
+
+
+## QUESTIONS TO CLIENT-
+### QUESTIONS                                        ANSWERS              OBJECTIVE           FUNCTION          CONSTRAINT
+
+
+QN 1-What should be the size of the machine?     2ft/2ft/2ft
+
+
+QN 2-what should be the cost of machine?         <4000
+
+
+QN 3-automatic or manually controlled?           automatic
+
+
+QN 4-for which shapes wrapping should be done?    for square shapes
+
+
+QN 5-should machine be user friendly?             yes 
+
+
+QN 6-should machine be portable?                  yes
+
+
+QN 7-finishing should be automatic or manual?     automatic
+
+
+QN 8-plastic sheet size ?                         as much as of square box
+
+
+QN 9-should wrapping done on all sides?           yes
+
+
+QN 10-which type of objects need to be wrapped?    square boxes(1ft/1ft/1ft)
+
+
+QN 11-quality of plastic?                        fit within budget
+
+
+QN 12-should there be any indication after completion of wrap?     yes
+
+        
+
+
+
+
+
+
+
