@@ -143,6 +143,6 @@ The manufacturing industry is planning to automate the process of wrapping the e
 
 
 
-The manufacturing industry is planning to automate the process of wrapping the end products with a machine.Typically wrapping is done with plastic sheets.The machine should be completely automatic as well as finishing should be automatic,it should be user friendly and can be used by common people,and the machine should be portable which can be transported easily from place to place.
+The manufacturing industry is planning to automate the process of wrapping the end products with a machine.Typically wrapping is done with plastic sheets.The machine should be completely automatic as well as finishing should be automatic,it should be user friendly and can be used by common people,and the machine should be portable which can be transported easily from place to place,the wrapping should be done on all sides,and there should be a clear indication on wrapping completion.
 
          
