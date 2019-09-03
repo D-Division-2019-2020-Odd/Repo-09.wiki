@@ -16,6 +16,7 @@ RADHIKA A
 
 
 ## USERS-
+RADHIKA A
 
 
 
@@ -67,9 +68,10 @@ QN 12-should there be any indication after completion of wrap?     yes
 TABLE -
 Clients objectives-
 
-|Sl.no|objectives.             |
-|-----|------------------------|
-| 01. |.                       |
+|Questions|answer|objective|function|constraint|
+|---------|------|---------|--------|----------|
+|Size.    |All 2ft|   *     |   
+
 
         
 
