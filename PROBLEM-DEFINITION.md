@@ -89,3 +89,26 @@ QN 12-should there be any indication after completion of wrap?     yes
 IDENTIFY CLIENT'S OBJECTIVES-
 
 LIST OF DESIGN OBJECTIVES-
+
+|SL NO|      OBJECTIVES      |
+|-----|----------------------|
+| 01  |   SQUARE SHAPES      |
+| 02  |   AUTOMATIC          |
+| 03  |WRAPPING ON ALL SIDES |
+| 04  |    INDICATION        |
+
+
+
+
+
+### PAIR-WISE COMPARISON CHAT (PCC)-
+
+|OBJECTIVES|STABLE|PORTABLE|AUTOMATIC|USER FRIENDLY|TOTAL|
+|----------|------|--------|---------|-------------|-----|
+|STABLE    |  *** |     1  |    1    |     1       |  3  |
+|PORTABLE  |  0   |   ***  |    0    |     0       |  0  |
+|AUTOMATIC |  0   |   1    |  ***    |     1       |  2  |
+|USER FRIENDLY| 0  |  1    |    0    |   ***       |  1  |
+
+
+         
