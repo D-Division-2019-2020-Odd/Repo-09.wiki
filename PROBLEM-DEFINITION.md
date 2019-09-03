@@ -65,6 +65,9 @@ QN 10-quality of plastic?                        fit within budget
 QN 11-should there be any indication after completion of wrap?     yes
 
 
+QN 12-Machine should work with the help of electricity/battery?    electricity
+
+
 
 ## TABLE OF OBJECTIVE/FUNCTIONS/CONSTRAINTS-
 
@@ -82,6 +85,7 @@ QN 11-should there be any indication after completion of wrap?     yes
 |object size|1ft/1ft/1ft|         |         |     *     |
 |quality of plastic|within budget|         |        |    *      |
 |indication on completion|yes    |       |     *    |        |
+|machine should run in electricity/battery|electricity    |      |   *    |       |
 
 
 
@@ -101,18 +105,18 @@ LIST OF DESIGN OBJECTIVES-
 
 
 
-### PAIR-WISE COMPARISON CHAT (PCC)-
+### PAIR-WISE COMPARISON CHART (PCC)-
 
-|OBJECTIVES|STABLE|PORTABLE|AUTOMATIC|USER FRIENDLY|TOTAL|
+|OBJECTIVES|SQUARE SHAPE|AUTOMATIC|USER FRIENDLY|PORTABLE|TOTAL|
 |----------|------|--------|---------|-------------|-----|
-|STABLE    |  *** |     1  |    1    |     1       |  3  |
-|PORTABLE  |  0   |   ***  |    0    |     0       |  0  |
-|AUTOMATIC |  0   |   1    |  ***    |     1       |  2  |
-|USER FRIENDLY| 0  |  1    |    0    |   ***       |  1  |
+|SQUARE SHAPE |  *** |     1  |    0    |     0       |  1  |
+|AUTOMATIC |  1   |   ***  |    1    |     0       |  2  |
+|USER FRIENDLY|  0   |   1    |  ***    |     1       |  2  |
+|PORTABLE| 0  |  1    |    1    |   ***       |  2 |
 
 ### PROBLEM DEFINITION VERSION 1.1-
 
-The manufacturing industry is planning to automate the process of wrapping the end products with a machine.Typically wrapping is done with plastic sheets.The machine should be stable,It should be fully automatic and the objects should be square shaped.
+The manufacturing industry is planning to automate the process of wrapping the end products with a machine.Typically wrapping is done with plastic sheets.The machine should be completely automatic,it should also be user friendly,it should also be portable and should easily be able to transport from place to place,and the machine should be able to wrap all the square shaped objects.
 
 ### IDENTIFYING CONSTRAINTS -
 
@@ -135,12 +139,13 @@ The manufacturing industry is planning to automate the process of wrapping the e
 |-----|------------------|
 |  01 |WRAPPING ON ALL SIDES|
 |  02 |INDICATION ON COMPLETION|
+|  03 |MACHINE SHOULD RUN IN ELECTRICITY|
 
 
 ### PROBLEM DEFINITION VERSION 1.3-
 
 
 
-The manufacturing industry is planning to automate the process of wrapping the end products with a machine.Typically wrapping is done with plastic sheets.The machine should be completely automatic as well as finishing should be automatic,it should be user friendly and can be used by common people,and the machine should be portable which can be transported easily from place to place,the wrapping should be done on all sides,and there should be a clear indication on wrapping completion.
+The manufacturing industry is planning to automate the process of wrapping the end products with a machine.Typically wrapping is done with plastic sheets.The machine should be completely automatic as well as finishing should be automatic,it should be user friendly and can be used by common people,and the machine should be portable which can be transported easily from place to place,the wrapping should be done for all square shape objects,and there should be a clear indication on wrapping completion.Note the size of the machine should be 2ft by all dimensions,the cost of the machine should be less than 4000,the width of the plastic sheet should exactly be that of the square boxes,the size of the object being wrapped using machine should be 1ft/1ft/1ft,and the quality of plastic should be within budget.The wrapping should be done on all sides,there should be a clear indication on wrapping completion,and for operating the machine there should be compulsory use of electricity.
 
          
