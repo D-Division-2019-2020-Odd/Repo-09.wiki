@@ -63,6 +63,14 @@ QN 11-quality of plastic?                        fit within budget
 
 QN 12-should there be any indication after completion of wrap?     yes
 
+
+TABLE -
+Clients objectives-
+
+|Sl.no|objectives.             |
+|-----|------------------------|
+| 01. |.                       |
+
         
 
 
