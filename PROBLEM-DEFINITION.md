@@ -110,5 +110,18 @@ LIST OF DESIGN OBJECTIVES-
 |AUTOMATIC |  0   |   1    |  ***    |     1       |  2  |
 |USER FRIENDLY| 0  |  1    |    0    |   ***       |  1  |
 
+### PROBLEM DEFINITION VERSION 1.1-
 
+The manufacturing industry is planning to automate the process of wrapping the end products with a machine.Typically wrapping is done with plastic sheets.The machine should be stable,It should be fully automatic and should be user friendly  
+and can be transported from place to place(portable).The products should be wrapped on all sides using plastic sheets.
+
+### IDENTIFYING CONSTRAINTS -
+
+|SL NO|    CONSTRAINTS      |
+|-----|---------------------|
+|  01 |Size of the machine should be 2ft by all dimensions|
+|  02 |cost of the machine should be less than 4000       |
+|  03 |width of plastic sheet should be that of square boxes|
+|  04 |size of objects being wrapped using machine should be 1ft/1ft/1ft|
+|  05 |quality of plastic being used should be within budget |
          
