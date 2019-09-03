@@ -79,10 +79,10 @@ QN 12-should there be any indication after completion of wrap?     yes
 |portable|yes      |         |   *      |         |
 |finishing A/M|automatic|    *    |         |        |
 |sheet width|as of boxes|        |          |     *   |
-|wrapping on all sides|yes    |    *   |        |        |
+|wrapping on all sides|yes    |       |   *     |        |
 |object size|1ft/1ft/1ft|         |         |     *     |
 |quality of plastic|within budget|         |        |    *      |
-|indication on completion|yes    |   *    |         |        |
+|indication on completion|yes    |       |     *    |        |
 
 
 
