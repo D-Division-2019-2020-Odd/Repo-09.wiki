@@ -65,7 +65,8 @@ QN 11-quality of plastic?                        fit within budget
 QN 12-should there be any indication after completion of wrap?     yes
 
 
-TABLE -
+
+## TABLE OF OBJECTIVE/FUNCTIONS/CONSTRAINTS-
 
 
 |Questions|answer|objective|function|constraint|
