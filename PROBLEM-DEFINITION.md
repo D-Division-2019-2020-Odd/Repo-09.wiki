@@ -124,4 +124,24 @@ and can be transported from place to place(portable).The products should be wrap
 |  03 |width of plastic sheet should be that of square boxes|
 |  04 |size of objects being wrapped using machine should be 1ft/1ft/1ft|
 |  05 |quality of plastic being used should be within budget |
+
+
+### PROBLEM DEFINITION VERSION 1.2-
+
+The manufacturing industry is planning to automate the process of wrapping the end products with a machine.Typically wrapping is done with plastic sheets.The size of the machine should be 2ft by all dimensions,the cost of the machine should be less than 4000,the width of plastic sheet should be that of square boxes,the size of objects being wrapped using machine should be 1ft/1ft/1ft,and the quality of plastic being used should be within the budget.
+
+### IDENTIFY THE FUNCTION-
+
+|SL NO|    FUNCTIONS     |
+|-----|------------------|
+|  01 |  AUTOMATIC       |
+|  02 |  USER FRIENDLY   |
+|  03 |  PORTABLE        |
+
+### PROBLEM DEFINITION VERSION 1.3-
+
+
+
+The manufacturing industry is planning to automate the process of wrapping the end products with a machine.Typically wrapping is done with plastic sheets.The machine should be completely automatic as well as finishing should be automatic,it should be user friendly and can be used by common people,and the machine should be portable which can be transported easily from place to place.
+
          
