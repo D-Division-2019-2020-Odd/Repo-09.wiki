@@ -66,18 +66,19 @@ QN 12-should there be any indication after completion of wrap?     yes
 
 
 TABLE -
-Clients objectives-
+
 
 |Questions|answer|objective|function|constraint|
 |---------|------|---------|--------|----------|
 |Size.    |All 2ft|   *     |   
-
-
-        
-
-
-
-
-
-
-
+|cost     |<4000  |         |       | *         |       
+|automatic/manually|automatic|        |    *  |           |
+|which shapes|square shapes|   *     |      |        | 
+|user friendly|yes     |       |   *    |         |
+|portable|yes      |         |   *      |         |
+|finishing A/M|automatic|    *    |         |        |
+|sheet width|as of boxes|        |          |     *   |
+|wrapping on all sides|yes    |    *   |        |        |
+|object size|1ft/1ft/1ft|         |         |     *     |
+|quality of plastic|within budget|     *    |        |         |
+|indication on completion|yes    |       |   *      |        |
