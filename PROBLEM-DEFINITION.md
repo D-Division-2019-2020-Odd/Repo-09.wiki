@@ -94,8 +94,7 @@ LIST OF DESIGN OBJECTIVES-
 |-----|----------------------|
 | 01  |   SQUARE SHAPES      |
 | 02  |   AUTOMATIC          |
-| 03  |WRAPPING ON ALL SIDES |
-| 04  |    INDICATION        |
+
 
 
 
@@ -112,8 +111,7 @@ LIST OF DESIGN OBJECTIVES-
 
 ### PROBLEM DEFINITION VERSION 1.1-
 
-The manufacturing industry is planning to automate the process of wrapping the end products with a machine.Typically wrapping is done with plastic sheets.The machine should be stable,It should be fully automatic and should be user friendly  
-and can be transported from place to place(portable).The products should be wrapped on all sides using plastic sheets.
+The manufacturing industry is planning to automate the process of wrapping the end products with a machine.Typically wrapping is done with plastic sheets.The machine should be stable,It should be fully automatic and the objects should be square shaped.
 
 ### IDENTIFYING CONSTRAINTS -
 
@@ -137,6 +135,9 @@ The manufacturing industry is planning to automate the process of wrapping the e
 |  01 |  AUTOMATIC       |
 |  02 |  USER FRIENDLY   |
 |  03 |  PORTABLE        |
+|  04 |WRAPPING ON ALL SIDES|
+|  05 |INDICATION ON COMPLETION|
+
 
 ### PROBLEM DEFINITION VERSION 1.3-
 
