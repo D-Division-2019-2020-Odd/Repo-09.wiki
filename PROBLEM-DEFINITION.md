@@ -47,22 +47,22 @@ QN 5-should machine be user friendly?             yes
 QN 6-should machine be portable?                  yes
 
 
-QN 7-finishing should be automatic or manual?     automatic
 
 
-QN 8-plastic sheet size ?                         as much as of square box
+
+QN 7-plastic sheet size ?                         as much as of square box
 
 
-QN 9-should wrapping done on all sides?           yes
+QN 8-should wrapping done on all sides?           yes
 
 
-QN 10-which type of objects need to be wrapped?    square boxes(1ft/1ft/1ft)
+QN 9-which type of objects need to be wrapped?    square boxes(1ft/1ft/1ft)
 
 
-QN 11-quality of plastic?                        fit within budget
+QN 10-quality of plastic?                        fit within budget
 
 
-QN 12-should there be any indication after completion of wrap?     yes
+QN 11-should there be any indication after completion of wrap?     yes
 
 
 
@@ -77,7 +77,6 @@ QN 12-should there be any indication after completion of wrap?     yes
 |which shapes|square shapes|   *     |      |        | 
 |user friendly|yes     |       |   *    |         |
 |portable|yes      |         |   *      |         |
-|finishing A/M|automatic|    *    |         |        |
 |sheet width|as of boxes|        |          |     *   |
 |wrapping on all sides|yes    |       |   *     |        |
 |object size|1ft/1ft/1ft|         |         |     *     |
@@ -94,6 +93,8 @@ LIST OF DESIGN OBJECTIVES-
 |-----|----------------------|
 | 01  |   SQUARE SHAPES      |
 | 02  |   AUTOMATIC          |
+| 03  |  USER FRIENDLY       |
+| 04  |    PORTABLE          |
 
 
 
@@ -132,11 +133,8 @@ The manufacturing industry is planning to automate the process of wrapping the e
 
 |SL NO|    FUNCTIONS     |
 |-----|------------------|
-|  01 |  AUTOMATIC       |
-|  02 |  USER FRIENDLY   |
-|  03 |  PORTABLE        |
-|  04 |WRAPPING ON ALL SIDES|
-|  05 |INDICATION ON COMPLETION|
+|  01 |WRAPPING ON ALL SIDES|
+|  02 |INDICATION ON COMPLETION|
 
 
 ### PROBLEM DEFINITION VERSION 1.3-
