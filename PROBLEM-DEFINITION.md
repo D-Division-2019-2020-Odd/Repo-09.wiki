@@ -71,7 +71,7 @@ QN 12-should there be any indication after completion of wrap?     yes
 
 |Questions|answer|objective|function|constraint|
 |---------|------|---------|--------|----------|
-|Size.    |All 2ft|   *     |   
+|Size.    |All 2ft|        |        |    *     |
 |cost     |<4000  |         |       | *         |       
 |automatic/manually|automatic|        |    *  |           |
 |which shapes|square shapes|   *     |      |        | 
@@ -81,5 +81,5 @@ QN 12-should there be any indication after completion of wrap?     yes
 |sheet width|as of boxes|        |          |     *   |
 |wrapping on all sides|yes    |    *   |        |        |
 |object size|1ft/1ft/1ft|         |         |     *     |
-|quality of plastic|within budget|     *    |        |         |
-|indication on completion|yes    |       |   *      |        |
+|quality of plastic|within budget|         |        |    *      |
+|indication on completion|yes    |   *    |         |        |
