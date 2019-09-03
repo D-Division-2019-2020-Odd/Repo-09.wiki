@@ -83,3 +83,9 @@ QN 12-should there be any indication after completion of wrap?     yes
 |object size|1ft/1ft/1ft|         |         |     *     |
 |quality of plastic|within budget|         |        |    *      |
 |indication on completion|yes    |   *    |         |        |
+
+
+
+IDENTIFY CLIENT'S OBJECTIVES-
+
+LIST OF DESIGN OBJECTIVES-
