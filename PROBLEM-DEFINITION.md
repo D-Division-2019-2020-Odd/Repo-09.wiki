@@ -74,18 +74,18 @@ QN 12-Machine should work with the help of electricity/battery?    electricity
 
 |Questions|answer|objective|function|constraint|
 |---------|------|---------|--------|----------|
-|Size.    |All 2ft|        |        |    *     |
-|cost     |<4000  |         |       | *         |       
-|automatic/manually|automatic|        |    *  |           |
-|which shapes|square shapes|   *     |      |        | 
-|user friendly|yes     |       |   *    |         |
-|portable|yes      |         |   *      |         |
-|sheet width|as of boxes|        |          |     *   |
-|wrapping on all sides|yes    |       |   *     |        |
+|what should be the role of machine|it should seal packets|        |  *      |         |
+|what should be the size of machine?   |2ft/2ft/2ft|        |        |    *     |
+|what should be the cost of machine?     |less then 4000  |         |       | *         |       
+|sealing should be automatic or manual?|automatic|        |    *  |           |
+|what should be the size of packet which needs to be sealed?|     |   *     |      |        | 
+|machine should be user friendly or not?|yes     |       |   *    |         |
+|machine should be portable or not?|yes      |         |   *      |         |
+||as of boxes|        |          |     *   |
+|what is the time required to seal single pack?|1 minute    |       |   *     |        |
 |object size|1ft/1ft/1ft|         |         |     *     |
-|quality of plastic|within budget|         |        |    *      |
-|indication on completion|yes    |       |     *    |        |
-|machine should run in electricity/battery|electricity    |      |   *    |       |
+|what should be the quality of plastic?|within budget|         |        |    *      |
+|should there be any indication on completion?|yes    |       |     *    |        |
 
 
 
