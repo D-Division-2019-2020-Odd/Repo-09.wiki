@@ -25,47 +25,10 @@ RADHIKA A
 
 
 
-## QUESTIONS TO CLIENT-
-### QUESTIONS                                        ANSWERS              OBJECTIVE           FUNCTION          CONSTRAINT
-
-
-QN 1-What should be the size of the machine?     2ft/2ft/2ft
-
-
-QN 2-what should be the cost of machine?         <4000
-
-
-QN 3-automatic or manually controlled?           automatic
-
-
-QN 4-for which shapes wrapping should be done?    for square shapes
-
-
-QN 5-should machine be user friendly?             yes 
-
-
-QN 6-should machine be portable?                  yes
 
 
 
 
-
-QN 7-plastic sheet size ?                         as much as of square box
-
-
-QN 8-should wrapping done on all sides?           yes
-
-
-QN 9-which type of objects need to be wrapped?    square boxes(1ft/1ft/1ft)
-
-
-QN 10-quality of plastic?                        fit within budget
-
-
-QN 11-should there be any indication after completion of wrap?     yes
-
-
-QN 12-Machine should work with the help of electricity/battery?    electricity
 
 
 
@@ -74,17 +37,16 @@ QN 12-Machine should work with the help of electricity/battery?    electricity
 
 |Questions|answer|objective|function|constraint|
 |---------|------|---------|--------|----------|
-|what should be the role of machine|it should seal packets|        |  *      |         |
+|what should be the role of machine|it should seal packets|   *     |        |         |
 |what should be the size of machine?   |2ft/2ft/2ft|        |        |    *     |
-|what should be the cost of machine?     |less then 4000  |         |       | *         |       
-|sealing should be automatic or manual?|automatic|        |    *  |           |
-|what should be the size of packet which needs to be sealed?|     |   *     |      |        | 
-|machine should be user friendly or not?|yes     |       |   *    |         |
-|machine should be portable or not?|yes      |         |   *      |         |
-||as of boxes|        |          |     *   |
+|what should be the cost of machine?     |4000 rupees |         |       | *         |       
+|sealing should be automatic or manual?|automatic|  *      |      |           |
+|what should be the size of packet which needs to be sealed?|  20cms   |        |      |   *     | 
+|machine should be user friendly or not?|yes     |   *    |       |         |
+|machine should be portable or not?|yes      |    *     |         |         |
+|what should be the weight of the machine?|10kg     |        |          |     *   |
 |what is the time required to seal single pack?|1 minute    |       |   *     |        |
-|object size|1ft/1ft/1ft|         |         |     *     |
-|what should be the quality of plastic?|within budget|         |        |    *      |
+|what should be the speed of sealing| 1 packet/minute|       |    *      |        |
 |should there be any indication on completion?|yes    |       |     *    |        |
 
 
@@ -95,8 +57,8 @@ LIST OF DESIGN OBJECTIVES-
 
 |SL NO|      OBJECTIVES      |
 |-----|----------------------|
-| 01  |   SQUARE SHAPES      |
-| 02  |   AUTOMATIC          |
+| 01  |   AUTOMATIC      |
+| 02  |   SEAL PACKETS         |
 | 03  |  USER FRIENDLY       |
 | 04  |    PORTABLE          |
 
@@ -107,12 +69,12 @@ LIST OF DESIGN OBJECTIVES-
 
 ### PAIR-WISE COMPARISON CHART (PCC)-
 
-|OBJECTIVES|SQUARE SHAPE|AUTOMATIC|USER FRIENDLY|PORTABLE|TOTAL|
+|OBJECTIVES|AUTOMATIC|SEAL PACKETS|USER FRIENDLY|PORTABLE|TOTAL|
 |----------|------|--------|---------|-------------|-----|
-|SQUARE SHAPE |  *** |     1  |    0    |     0       |  1  |
-|AUTOMATIC |  1   |   ***  |    1    |     0       |  2  |
+|AUTOMATIC |  *** |     1  |    0    |    1       |  2  |
+|SEAL PACKETS |  0   |   ***  |    0    |     1       |  1  |
 |USER FRIENDLY|  0   |   1    |  ***    |     1       |  2  |
-|PORTABLE| 0  |  1    |    1    |   ***       |  2 |
+|PORTABLE| 0  |  1    |    0    |   ***       |  1 |
 
 ### PROBLEM DEFINITION VERSION 1.1-
 
