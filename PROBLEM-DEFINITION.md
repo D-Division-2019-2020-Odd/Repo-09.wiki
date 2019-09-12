@@ -48,7 +48,7 @@ RADHIKA A
 |what is the time required to seal single pack?|1 minute    |       |   *     |        |
 |what should be the speed of sealing| 1 packet/minute|       |    *      |        |
 |should there be any indication on completion?|yes    |       |     *    |        |
-
+|what should be the quality of plastic?|polythene|          |           |     *     |    
 
 
 ## IDENTIFY CLIENT'S OBJECTIVES-
@@ -78,36 +78,36 @@ LIST OF DESIGN OBJECTIVES-
 
 ### PROBLEM DEFINITION VERSION 1.1-
 
-The manufacturing industry is planning to automate the process of wrapping the end products with a machine.Typically wrapping is done with plastic sheets.The machine should be completely automatic,it should also be user friendly,it should also be portable and should easily be able to transport from place to place,and the machine should be able to wrap all the square shaped objects.
-
+The manufacturing industry is planning to automate the process of wrapping the end products with a machine.Typically wrapping is done with plastic sheets.The machine should be completely automatic,it should also be user friendly,it should also be portable and should easily be able to transport from place to place,and the machine should be able to seal packets
+of required sizes.
 ### IDENTIFYING CONSTRAINTS -
 
 |SL NO|    CONSTRAINTS      |
 |-----|---------------------|
-|  01 |Size of the machine should be 2ft by all dimensions|
-|  02 |cost of the machine should be less than 4000       |
-|  03 |width of plastic sheet should be that of square boxes|
-|  04 |size of objects being wrapped using machine should be 1ft/1ft/1ft|
-|  05 |quality of plastic being used should be within budget |
+|  01 |Size of the machine should be 2ft/2ft/2ft|
+|  02 |cost of the machine should be 4000 rupees       |
+|  03 |size of packets which needs to be sealed should be 20cms|
+|  04 |weight of the machine should be 10kg|
+|  05 |quality of plastic being used should be of polythene |
 
 
 ### PROBLEM DEFINITION VERSION 1.2-
 
-The manufacturing industry is planning to automate the process of wrapping the end products with a machine.Typically wrapping is done with plastic sheets.The size of the machine should be 2ft by all dimensions,the cost of the machine should be less than 4000,the width of plastic sheet should be that of square boxes,the size of objects being wrapped using machine should be 1ft/1ft/1ft,and the quality of plastic being used should be within the budget.
+The manufacturing industry is planning to automate the process of wrapping the end products with a machine.Typically wrapping is done with plastic sheets.The size of the machine should be 2ft/2ft/2ft,the cost of the machine should be of rupees 4000,the size of packets which needs to be sealed should be 20cms,and the weight of the machine should be 10kg,the quality of plastic being used should be of polythene.
 
 ### IDENTIFY THE FUNCTION-
 
 |SL NO|    FUNCTIONS     |
 |-----|------------------|
-|  01 |WRAPPING ON ALL SIDES|
-|  02 |INDICATION ON COMPLETION|
-|  03 |MACHINE SHOULD RUN IN ELECTRICITY|
+|  01 |TIME REQUIRED SEAL SINGLE PACK IS 1 MINUTE|
+|  02 |SEALING SPEED OF MACHINE IS 1 PACKET PER MINUTE|
+|  03 |INDICATION ON COMPLETION|
 
 
 ### PROBLEM DEFINITION VERSION 1.3-
 
 
 
-The manufacturing industry is planning to automate the process of wrapping the end products with a machine.Typically wrapping is done with plastic sheets.The machine should be completely automatic as well as finishing should be automatic,it should be user friendly and can be used by common people,and the machine should be portable which can be transported easily from place to place,the wrapping should be done for all square shape objects,and there should be a clear indication on wrapping completion.Note the size of the machine should be 2ft by all dimensions,the cost of the machine should be less than 4000,the width of the plastic sheet should exactly be that of the square boxes,the size of the object being wrapped using machine should be 1ft/1ft/1ft,and the quality of plastic should be within budget.The wrapping should be done on all sides,there should be a clear indication on wrapping completion,and for operating the machine there should be compulsory use of electricity.
+The manufacturing industry is planning to automate the process of wrapping the end products with a machine.Typically wrapping is done with plastic sheets.The machine should be completely automatic as well as finishing should be automatic,it should be user friendly and can be used by common people,and the machine should be portable which can be transported easily from place to place,the machine should be able to seal packets of required size.Note the size of the machine should be 2ft/2ft/2ft,the cost of the machine should be rupees 4000,the size of packets that needs to be sealed should be of 20cms,the weight of machine should be 10 kg,the quality of plastic being used The wrapping should be done on all sides,there should be of polythene.There should be a clear indication on wrapping completion,the time taken by machine to seal single packet should be 1 minute,the machine sealing rate should be 1 packet per minute.
 
          
