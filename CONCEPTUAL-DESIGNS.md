@@ -9,3 +9,16 @@
 
 
 ![BLACK BOX](https://github.com/D-Division-2019-2020-Odd/Repo-09/blob/master/RAMESH%20PAINT.png?raw=true)
+
+
+USER ACTION AND SYSTEM ACTION CHART-
+
+|USER ACTION|SYSTEM ACTION|
+|-----------|-------------|
+|1)supply electricity|*detects electricity|
+|                    |*machine starts working|
+|2)sealing           |                     |
+|*when packets are brought near machine|*machine detects packets|
+|                                  |*machine starts sealing|
+|3)sealed packets           |*collected as indicated by machine manually|
+|4)indication        |*indicates completion of sealing|
