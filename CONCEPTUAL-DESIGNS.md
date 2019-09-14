@@ -22,10 +22,12 @@
 
 |USER ACTION|SYSTEM ACTION|
 |-----------|-------------|
-|1)supply electricity|*detects electricity|
-|                    |*machine starts working|
-|2)sealing           |                     |
-|*when packets are brought near machine|*machine detects packets|
-|                                  |*machine starts sealing|
-|3)sealed packets           |*collected as indicated by machine manually|
-|4)indication        |*indicates completion of sealing|
+|1)filling plastic by user into the machine|*machine contains pastic for purpose of wrapping and sealing|
+|         2) SEALING          ||
+|brings packets towards machine          |machine senses the product                    |
+|                                       |machine receives product|
+|                                       |machine seals the product|
+|       3)INDICATION     |                 |
+| user collects sealed product                              |machine completes sealing|
+|                       |gives output as beeping sound on sealing completion|
+
