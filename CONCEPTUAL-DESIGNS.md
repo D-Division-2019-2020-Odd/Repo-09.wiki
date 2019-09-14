@@ -49,3 +49,11 @@
 
 
 ![GLASS BOX](https://github.com/D-Division-2019-2020-Odd/Repo-09/blob/master/GLASS%20BOX.png?raw=true)
+
+
+
+## MORPHOLOGICAL CHART-
+
+|  FUNCTION    |MEAN 1| MEAN 2 |MEAN 3 |
+|--------------|------|--------|-------|
+|WRAPPING      |ROLLER|
