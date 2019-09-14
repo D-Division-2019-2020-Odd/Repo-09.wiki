@@ -11,6 +11,13 @@
 
 
 
+
+![BLACK BOX](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-09/2045fc403da35c65e4dd323781bf7fa234ece68f/PLASTIC%20WRAPPING%20MACHINE.png)
+
+
+
+
+
 ## USER ACTION AND SYSTEM ACTION CHART-
 
 |USER ACTION|SYSTEM ACTION|
