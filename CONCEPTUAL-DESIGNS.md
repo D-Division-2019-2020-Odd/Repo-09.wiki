@@ -8,7 +8,7 @@
 ## BLACK BOX
 
 
-![BLACK BOX](https://github.com/D-Division-2019-2020-Odd/Repo-09/blob/master/RAMESH%20PAINT.png?raw=true)
+
 
 
 ## USER ACTION AND SYSTEM ACTION CHART-
