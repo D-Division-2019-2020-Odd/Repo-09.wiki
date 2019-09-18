@@ -39,8 +39,6 @@
 
 
 
-![function tree](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-09/8ad5afd082bbc55d7732b77db836d2765138052a/function%20tree.png)
-
 
 
 
