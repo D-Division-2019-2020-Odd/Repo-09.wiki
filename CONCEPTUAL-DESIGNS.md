@@ -32,6 +32,14 @@
 |                       |gives output as beeping sound on sealing completion|
 
 
+
+
+## FUNCTIONAL DECOMPOSITION CHART-
+|SL.NO|     FUNCTIONS       |
+|-----|---------------------|
+|  1  |D
+
+
 ## FUNCTION TREE-
 
 
