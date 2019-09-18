@@ -37,7 +37,16 @@
 ## FUNCTIONAL DECOMPOSITION CHART-
 |SL.NO|     FUNCTIONS       |
 |-----|---------------------|
-|  1  |D
+|  1  |device ON/OFF indication|
+|  2  |sense product     |
+|  3  |receive product   |
+|  4  |seal product      |
+|  5  |indication on completion|
+|  6  |heat coil        |
+|  7  |waste collection |
+|  8  |remove air       |
+|  9  |temperory sealing product|
+|  10 |dispense product |
 
 
 ## FUNCTION TREE-
