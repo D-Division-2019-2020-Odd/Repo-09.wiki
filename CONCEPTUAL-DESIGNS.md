@@ -31,7 +31,7 @@
 | user collects sealed product                              |machine completes sealing|
 |                       |gives output as beeping sound on sealing completion|
 |       3)WASTE DISPENSE  |                |
-|                         |  removing extra left waste seal  |
+| user removes waste manually                      |  removing extra left waste seal  |
 |                         |  products gets dispensed         |
 |                         |sealers are transferred to their original positions|
 
