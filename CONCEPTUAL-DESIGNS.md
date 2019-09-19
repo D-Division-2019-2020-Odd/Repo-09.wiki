@@ -22,14 +22,18 @@
 
 |USER ACTION|SYSTEM ACTION|
 |-----------|-------------|
-|1)filling plastic by user into the machine|*machine contains pastic for purpose of wrapping and sealing|
-|         2) SEALING          ||
+|         1) SEALING          ||
 |brings packets towards machine          |machine senses the product                    |
 |                                       |machine receives product|
-|                                       |machine seals the product|
-|       3)INDICATION     |                 |
+|                                       |heating coil heats and seals the product|
+|                                       |removing air from products |
+|       2)INDICATION     |                 |
 | user collects sealed product                              |machine completes sealing|
 |                       |gives output as beeping sound on sealing completion|
+|       3)WASTE DISPENSE  |                |
+|                         |  removing extra left waste seal  |
+|                         |  products gets dispensed         |
+|                         |sealers are transferred to their original positions|
 
 
 
