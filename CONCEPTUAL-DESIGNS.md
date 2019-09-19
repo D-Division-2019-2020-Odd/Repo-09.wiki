@@ -98,7 +98,7 @@
 ![DESIGN 1](https://github.com/D-Division-2019-2020-Odd/Repo-09/blob/master/WhatsApp%20Image%202019-09-19%20at%209.33.28%20PM.jpeg?raw=true)
 
 
-
+![DESIGN 3](https://github.com/D-Division-2019-2020-Odd/Repo-09/blob/master/WhatsApp%20Image%202019-09-19%20at%209.33.29%20PM%20(2).jpeg?raw=true)
 
 
 
