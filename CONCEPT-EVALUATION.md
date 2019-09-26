@@ -25,3 +25,6 @@
 | Total |        |   48      |       |  0      |  13     |
 
 •The best selected design is:
+
+
+### JUSTIFICATION
