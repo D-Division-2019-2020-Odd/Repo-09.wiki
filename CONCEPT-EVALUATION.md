@@ -16,10 +16,10 @@
 ### PUGH CHART
 |OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2| DESIGN IDEA 3|DESIGN IDEA 4|                     
 |-----|-----|------|------|-------|-------|
-| Automatic |      |       |        |        |          |
-| Sealing |      |      |       |     |        |
-| User friendly |      |      |       |      |      |
-| Portable |      |       |         |        |        |
+| Automatic |      |       |datum        |        |          |
+| Sealing |      |      |datum       |     |        |
+| User friendly |      |      | datum      |      |      |
+| Portable |      |       |  datum       |        |        |
 | +Score |       |        |       |        |        |
 | -Score |        |       |       |         |         |
 | Total |        |         |       |        |       |
