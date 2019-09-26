@@ -8,10 +8,10 @@
 ## .)Assigning weightage for the stated objectives 
 |  OBJECTIVES  |  WEIGHTAGE  |
 |--------------|-------------|
-|  AUTOMATIC     |             |
-|  SEALING     |             |
-| USER FRIENDLY |            |
-| PORTABLE      |            |
+|  AUTOMATIC     |   8          |
+|  SEALING     |      9       |
+| USER FRIENDLY |      7      |
+| PORTABLE      |      6     |
 
 ### PUGH CHART
 |OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2| DESIGN IDEA 3|DESIGN IDEA 4|                     
