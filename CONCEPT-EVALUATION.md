@@ -23,3 +23,5 @@
 | +Score |       |        |       |        |        |
 | -Score |        |       |       |         |         |
 | Total |        |         |       |        |       |
+
+•The best selected design is:
