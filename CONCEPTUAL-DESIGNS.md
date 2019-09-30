@@ -95,18 +95,17 @@
 
 
 ### DESIGN 1-
-![DESIGN 1](https://github.com/D-Division-2019-2020-Odd/Repo-09/blob/master/WhatsApp%20Image%202019-09-19%20at%209.33.28%20PM.jpeg?raw=true)
+![Design 1](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-09/12f0afd1cc78887fd2130f3da52a4bd4c3e6a3d6/IMG-20190930-WA0039.jpg)
+
+
+
+### DESIGN 2-
+
 
 
 
 
 ### DESIGN 3-
-
-
-
-
-
-### DESIGN 2-
 
 
 
