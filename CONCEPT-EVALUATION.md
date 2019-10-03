@@ -5,7 +5,7 @@
 2.SEALING
 3.USER FRIENDLY
 4.PORTABLE
-## .)Assigning weightage for the stated objectives 
+## 1)Assigning weightage for the stated objectives 
 |  OBJECTIVES  |  WEIGHTAGE  |
 |--------------|-------------|
 |  AUTOMATIC     |   8          |
@@ -19,12 +19,14 @@
 | Automatic |  8   |  ++      |datum        |   +     |   +       |
 | Sealing |  9   |  ++    |datum       | +    |  ++      |
 | User friendly |  7    |  +    | datum      |   -   |  -     |
-| Portable |  6    |  +     |  datum       |  --      |  -       |
+| Portable |  6    |  -    |  datum       |  --      |  -       |
 | +Score |       |   +48     |       |  +19      |  +26     |
-| -Score |        |   0    |       |  -19       |   -13      |
-| Total |        |   48      |       |  0      |  13     |
+| -Score |        |   6   |       |  13       |   -13      |
+| Total |        |   42     |       |  0      |  13     |
 
-•The best selected design is:
+•The best selected design is:DESIGN 1
 
 
 ### JUSTIFICATION
+
+
