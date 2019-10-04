@@ -6,9 +6,10 @@
 |sl no|      NAME              |
 |-----|------------------------|
 |  01 |  SHASHANK DESHPANDE    |
-|  02 |  RAMESH PATIL          |
-|  03 |  GOUTAM M              |
-|  04 |  DILAWAR C             |
+|  02 |  MOHAN R HEGDE         |
+|  03 |  RAMESH PATIL          |
+| 04  |  GOUTAM M              |
+|  05 |  DILAWAR C             |
 
 # PLASTIC WRAPPING MACHINE
 
