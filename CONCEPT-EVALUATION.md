@@ -29,6 +29,9 @@
 
 
 ### JUSTIFICATION
+| Design  | Objective | Score  |          Justification           |
+   no                    given
+|----------|-----------|--------|----------------------------------|
 
-
-
+|   1       |Automatic|   ++     | Complete automatic only to place the material|
+                                  |  to be sealed it will be and sent out        |
