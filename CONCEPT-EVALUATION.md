@@ -1,10 +1,11 @@
 # Concept Evaluation
 
 ### IDENTIFIED OBJECTS 
-1.AUTOMATIC
-2.SEALING
-3.USER FRIENDLY
-4.PORTABLE
+* 1.AUTOMATIC
+* 2.SEALING
+* 3.USER FRIENDLY
+* 4.PORTABLE
+
 ## 1)Assigning weightage for the stated objectives 
 |  OBJECTIVES  |  WEIGHTAGE  |
 |--------------|-------------|
