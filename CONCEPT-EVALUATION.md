@@ -29,9 +29,7 @@
 
 
 ### JUSTIFICATION
-| Design  | Objective | Score  |          Justification           |
-   no                    given
-|----------|-----------|--------|----------------------------------|
-
-|   1       |Automatic|   ++     | Complete automatic only to place the material|
-                                  |  to be sealed it will be and sent out        |
+| Design number  | Objective | Score given  |          Justification           | 
+|----------------|-----------|---------------|----------------------------------|
+|   1       |Automatic|   ++     | Complete automatic only to place the material to be sealed it will be and sent out|
+|           |portable |   ++     |it is provided with nichrome wire for heating, it has two sealers the temperory sealer and final sealer and also provided with IR sensor|       
