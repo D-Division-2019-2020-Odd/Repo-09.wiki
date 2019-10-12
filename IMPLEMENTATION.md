@@ -3,7 +3,7 @@
 | 1   |Fiber plate|
 | 2   |
 | 3   |
-| 4   |DC motor fan|
+| 4   |
 | 5   |Battery|
 | 6   |Sealer|
 | 7   |DC Motor|
