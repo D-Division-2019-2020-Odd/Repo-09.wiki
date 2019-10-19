@@ -3,9 +3,9 @@
 | 1   |Fiber plate|               Fiber                |Length 2 ft -bredth 1.5ft                       |      1            |  Reservior     | 40₹|          
 | 3   |Jumper wire| using tin copper conductor                |                        |      5     | Connect two points to eachother without soldering                | 2₹|
 | 4   |Arduino board|         _                            |                        |      1             | Servo motor control           |850₹|                                 
-| 5   |DC Motor|             _                          |                        |      1            | For rotating fan                |170₹|
+| 5   |DC Motor|             _                          |    12 volt,60 rpm                    |      1            | For rotating fan                |170₹|
 | 6   |Nicrome wire| Nickle and chromium              |                        |         2         |  Cutting & Sealing            |    |
-| 7   |Dummy Shaft| Nickle-chromium                                   |                    |      2            | high strength                | 30₹
+| 7   |Dummy Shaft| Nickle-chromium                                   |                    |      2            |   -              | 30₹
 | 8   | Adapter  |               _                     |    2.4 amp                    |      1           |  Power supply                |50₹ |
 | 9 |Servo motor|                                     |    4.8 to 6 volts                   |         2        | Movement of Sealer                  |
 | 10|Vaccum pump|           -                         |     3volt                   |        1         | Air suction                  |217₹| 
@@ -36,4 +36,4 @@ WASTE DISPENSE
 |sl no|part name|Material with wich part is made up of|Discription about part|Quantity required|Fabrication process|Cost|
 |-----|---------|-------------------------------------|----------------------|-----------------|-------------------|----|
 |  1  |  Fan    |     Plastic                         |
-|  2  | DC Motor|     -                               |     -                |      1          | To rotating fan    |170₹ |
+|  2  | DC Motor|     -                               |     12volt, 60rpm              |      1          | To rotating fan    |170₹ |
