@@ -29,6 +29,8 @@ INDICATION
 |-----|---------|--------------------------------------|----------------------|-----------------|-------------------|----|
 |  1  |Bluetooth|        -                             |                       |      1          |   Control MIT app inventor|  300₹     |
 
+![aurdino](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-09/d1c940695c038f7663810b30fe377742464b2f95/IMG-20191023-WA0008%20(1).jpg)
+
 
 
 WASTE DISPENSE
