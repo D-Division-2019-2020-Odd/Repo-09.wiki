@@ -37,3 +37,5 @@ WASTE DISPENSE
 |-----|---------|-------------------------------------|----------------------|-----------------|-------------------|----|
 |  1  |  Fan    |     Plastic                         |
 |  2  | DC Motor|     -                               |     12volt, 60rpm              |      1          | To rotating fan    |170₹ |
+
+![aurdino](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-09/cf137e031555f22bff842e0449b22d8b6555cf4d/IMG-20191023-WA0006.jpg)
