@@ -43,6 +43,9 @@ WASTE DISPENSE
 ![aurdino](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-09/cf137e031555f22bff842e0449b22d8b6555cf4d/IMG-20191023-WA0006.jpg)
 
 
+![aurdino](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-09/86607099336e5002ea671e1c8ffad7612de8088c/IMG_20191023_224125%20(1).jpg)
+
+
 
 
 # INTEGRATED SYSTEM
