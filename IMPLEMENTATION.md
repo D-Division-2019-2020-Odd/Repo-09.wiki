@@ -1,15 +1,3 @@
-|Sl no| Part name|Material with which part is made up of|Description about part|Quantity required|fabrication process|cost|
-|-----|----------|-------------------------------------|------------------------|------------------|-----------------|----|
-| 1   |Fiber plate|               Fiber                |Length 2 ft -bredth 1.5ft                       |      1            |  Reservior     | 40₹|          
-| 3   |Jumper wire| using tin copper conductor                |                        |      5     | -                | 2₹|
-| 4   |Arduino board|         _                            |                        |      1             | -          |850₹|                                 
-| 5   |DC Motor|             _                          |    12 volt,60 rpm                    |      1            | -             |170₹|
-| 6   |Nicrome wire| Nickle and chromium              |                        |         2         |  -            |    |
-| 7   |Dummy Shaft| Nickle-chromium                                   |                    |      2            |   -              | 30₹
-| 8   | Adapter  |               _                     |    2.4 amp                    |      1           |                  |50₹ |
-| 9 |Servo motor|                                     |    4.8 to 6 volts                   |         2        | -                 |
-| 10|Vaccum pump|           -                         |     3volt                   |        1         |-                 |217₹| 
-| 11 |Bluetooth|                   |                             |          1        |     |300₹|
 
 SEALING 
 ##
@@ -60,3 +48,20 @@ WASTE DISPENSE
 
 
 ![mohan](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-09/224d827b57dbafe1f4f5f65ad4b16b5249305eb7/IMG_20191023_223215.jpg)
+
+
+
+
+
+|Sl no| Part name|Material with which part is made up of|Description about part|Quantity required|fabrication process|cost|
+|-----|----------|-------------------------------------|------------------------|------------------|-----------------|----|
+| 1   |Fiber plate|               Fiber                |Length 2 ft -bredth 1.5ft                       |      1            |  Reservior     | 40₹|          
+| 3   |Jumper wire| using tin copper conductor                |                        |      5     | -                | 2₹|
+| 4   |Arduino board|         _                            |                        |      1             | -          |850₹|                                 
+| 5   |DC Motor|             _                          |    12 volt,60 rpm                    |      1            | -             |170₹|
+| 6   |Nicrome wire| Nickle and chromium              |                        |         2         |  -            |    |
+| 7   |Dummy Shaft| Nickle-chromium                                   |                    |      2            |   -              | 30₹
+| 8   | Adapter  |               _                     |    2.4 amp                    |      1           |                  |50₹ |
+| 9 |Servo motor|                                     |    4.8 to 6 volts                   |         2        | -                 |
+| 10|Vaccum pump|           -                         |     3volt                   |        1         |-                 |217₹| 
+| 11 |Bluetooth|                   |                             |          1        |     |300₹|
