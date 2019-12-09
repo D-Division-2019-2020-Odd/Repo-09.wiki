@@ -34,7 +34,7 @@
 |   1       |Automatic|   ++     | Complete automatic only to place the material to be sealed it will be and sent out|
 |           |Sealing |   ++     |it is provided with nichrome wire for heating, it has two sealers the temperory sealer and final sealer and also provided with IR sensor| 
 |           |User friendly| +|   It is user friendly and easy to manage|
-|           | portable| -|It is not easyily portable to other place |
+|           | portable| +|It is  easily portable to other place |
 
 | Design number|Objective| score given |  Justification| 
 |--------------|---------|--------------|--------------|
