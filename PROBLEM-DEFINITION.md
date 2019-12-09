@@ -30,7 +30,7 @@ RADHIKA A
 |---------|------|---------|--------|----------|
 |what should be the role of machine|it should seal packets|   *     |        |         |
 |what should be the size of machine?   |1ft/1ft/20cm|        |        |    *     |
-|what should be the cost of machine?     |20000 rupees |         |       | *         |       
+|what should be the cost of machine?     |2000 rupees |         |       | *         |       
 |sealing should be automatic or manual?|automatic|  *      |      |           |
 |what should be the size of packet which needs to be sealed?|  10cms   |        |      |   *     | 
 |machine should be user friendly or not?|yes     |   *    |       |         |
@@ -105,7 +105,7 @@ The Shopkeeper is planning to automate the process of sealing in his shop to sea
          
 ## TASK SPECIFICATIONS
 
-From the beginning of our project, we constrained our design with seven task
+From the beginning of our project, we constrained our design with six task
 specifications. They are listed below.
 1. Machine is to be composed of conventional mechanisms
 2. Machine is to open box from initial flat position to open position.
