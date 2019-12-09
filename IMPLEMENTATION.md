@@ -5,14 +5,14 @@ SEALING
 |-----|---------|---------------------------------------|----------------------|-----------------|-------------------|--
 |  1  |Foam shhet|     Fiber                           |Length-2ft Bredth 1.5ft|     1            |-------       |₹40
 |  2  |Nicrome wire|   Nickle metal              |                       |     2          | - |       
-|  3  |Arduino|       -                                 |              -        |      1        | ₹900|        
+|  3  |Arduino|       -                                 |              -        |      1        | - |   ₹900|        
 |  4  |Dummy shaft|   Acrylic shaft                   |      -                |      2        |  -     |₹30|
 |  5  |Servo motor|   -                                 |     4.8 to 6 volt     |      2        |  -|                
 |  6  |Vaccum Pump|       -                             |       3 volt          |      1        | -        |200|
-|  7  |Jumper wire|  using tin copper cunductor         |                       |      5        |-|  2₹|
+|  7  |Jumper wire|  using tin copper conductor        |                       |      5        |-|  ₹2|
 
 
-![aurdino](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-09/5ac0340402bdee8a2f8fa83ba85d980d2e13a8d2/IMG_20191023_223824%20(1).jpg)
+
 
 
 
