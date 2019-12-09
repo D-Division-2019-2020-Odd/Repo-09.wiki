@@ -5,18 +5,18 @@
 
 |sl no|      NAME              |
 |-----|------------------------|
-|  01 |  SHASHANK DESHPANDE    |
+|  01 |  SACHIN PUJARI         |
 |  02 |  MOHAN R HEGDE         |
 |  03 |  RAMESH PATIL          |
 | 04  |  GOUTAM M              |
-|  05 |  DILAWAR C             |
 
-# PLASTIC WRAPPING MACHINE
+
+# PLASTIC SEALING MACHINE
 
 ### NEED STATEMENT:
  
 
-The manufacturing industry is planning to automate the process of wrapping the end product with a machine.Typically wrapping is done with plastic sheets.
+The Shopkeeper needs a Automated sealing machine to seal the product in his shop. A typical Sealing machine is required which can seal plastic.
 
  
 
