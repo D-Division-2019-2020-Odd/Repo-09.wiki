@@ -25,7 +25,7 @@
 | -Score |        |   6   |       |  13       |   -13      |
 | Total |        |   42     |       |  0      |  13     |
 
-•The best selected design is:DESIGN 1
+•### The best selected design is:DESIGN 1
 
 
 ### JUSTIFICATION
