@@ -48,5 +48,5 @@
 |-------|------------|------------|----------------|
 |  3   | Automatic|  +| The machine is semi Automatic,the machine needs human interaction while processing |
 |       | Sealing | +| The heating is done with heated metal plate and also with single plate|
-|       | User friendly | It is not much user friendly, the machine requires human interaction and not easy to maintain|
-|      | Portable | It is easy to move machine from one place to another|
+|       | User friendly | +|It is not much user friendly, the machine requires human interaction and not easy to maintain|
+|      | Portable | + |It is easy to move machine from one place to another|
