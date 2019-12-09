@@ -110,6 +110,7 @@ Vacuum packaging also allows for a special cooking method, sous-vide. Sous-vide,
 
 ### Food safety
 In an oxygen-depleted environment, anaerobic bacteria can proliferate, potentially causing food-safety issues. Some pathogens of concern in vacuum packed foods are spore-forming non-proteolytic Clostridium botulinum, Yersenia enterocolitica, and Listeria monocytogenes.[8] Vacuum packing is often used in combination with other food processing techniques, such as retorting or refrigeration, to inhibit the growth of anaerobic organisms.[8]
+![Sealer](https://tse4.mm.bing.net/th?id=OIP._p8aVoHXttzfbY9OW-iX9wHaD1&pid=Api&P=0&w=314&h=163)
 
 ### References
  Perdue, R (2009), "Vacuum Packaging", in Yam, K L (ed.), Encyclopedia of Packaging Technology, Wiley (published 2010), ISBN 978-0-470-08704-6
