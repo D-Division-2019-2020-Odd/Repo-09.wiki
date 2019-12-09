@@ -54,6 +54,5 @@ WASTE DISPENSE
 | 7   |Dummy Shaft| Nickle-chromium                                   |                    |      2            |   -              | ₹30
 | 8   | Adapter(3) |               _                     |    2 amp & 12 volt                   |      1           |                  |₹540 |
 | 9 |Servo motor(1)|                                     |    4.8 to 6 volts                   |         2        | ₹160             
-
 | 10|Vaccum pump(1)|           -                         |     3volt                   |        1         |-                 |₹217| 
 | 11 |Bluetooth(1)|                   |                             |          1        |     |₹300|
