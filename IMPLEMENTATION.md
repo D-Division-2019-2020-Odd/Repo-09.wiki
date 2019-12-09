@@ -26,7 +26,7 @@ CONTROL OF MACHINE
 
 ![aurdino](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-09/d1c940695c038f7663810b30fe377742464b2f95/IMG-20191023-WA0008%20(1).jpg)
 
-
+![autodesk](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-09/966e0dfe9febaa46ca98c5bfdef9d1242027f1bd/IMG_20191209_221534.jpg)
 
 WASTE DISPENSE
 ## 
