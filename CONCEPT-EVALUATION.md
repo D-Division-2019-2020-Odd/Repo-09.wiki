@@ -42,3 +42,11 @@
 |              |Sealing| ++  |    The machine contains with bottom sealer and top sealer |
 |              | User friendly| -|Machine is user friendly ,but needs the human interaction|
 |              | Portable| ++|This machine is not easily portable,because of material used |
+
+
+|Design | Objective | Score Given | Justification|
+|-------|------------|------------|----------------|
+|  3   | Automatic|  +| The machine is semi Automatic,the machine needs human interaction while processing |
+|       | Sealing | +| The heating is done with heated metal plate and also with single plate|
+|       | User friendly | It is not much user friendly, the machine requires human interaction and not easy to maintain|
+|      | Portable | It is easy to move machine from one place to another|
