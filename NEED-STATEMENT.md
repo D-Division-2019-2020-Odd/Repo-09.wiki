@@ -106,11 +106,12 @@ When foods are frozen without preparation, freezer burn can occur. It happens wh
 
 ### Sous-vide cooking
 Vacuum packaging also allows for a special cooking method, sous-vide. Sous-vide, French for under vacuum, involves poaching food that is vacuum sealed in a plastic bag.
+![sealer](https://tse3.mm.bing.net/th?id=OIP._iRZCowZM9O3uIGs1n3KYwHaHa&pid=Api&P=0&w=300&h=300)
 
 ### Food safety
 In an oxygen-depleted environment, anaerobic bacteria can proliferate, potentially causing food-safety issues. Some pathogens of concern in vacuum packed foods are spore-forming non-proteolytic Clostridium botulinum, Yersenia enterocolitica, and Listeria monocytogenes.[8] Vacuum packing is often used in combination with other food processing techniques, such as retorting or refrigeration, to inhibit the growth of anaerobic organisms.[8]
 
-References
+### References
  Perdue, R (2009), "Vacuum Packaging", in Yam, K L (ed.), Encyclopedia of Packaging Technology, Wiley (published 2010), ISBN 978-0-470-08704-6
 
  Soroka, W. Illustrated Glossary of Packaging Terminology (Second ed.). Institute of Packaging Professionals.
