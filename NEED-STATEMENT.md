@@ -80,6 +80,7 @@ Processed meat
 Large sausage logs
 Cheese (hard and soft)
 Thermoforming (rollstock) vacuum packaging machines
+![sealer](https://www.pack-machine.us/wp-content/uploads/2016/07/Plastic-bag-sealing-machine-T4-5-500x500.png)
 
 ### Thermoform packaging:
  Machines are used in larger production facilities for vacuum packaging products.
