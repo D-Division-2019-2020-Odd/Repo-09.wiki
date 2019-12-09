@@ -40,6 +40,7 @@ For delicate food items which might be crushed by the vacuum packing process (su
 
 Tabletop vacuum packaging machine
 Single chamber sealers require the entire product to be placed within the machine. Like external sealers, a plastic bag is typically used for packaging. Once the product is placed in the machine, the lid is closed and air is removed. Then, there is a heat seal inside the chamber that will seal the bag, after sealing the bag the chamber is refilled with air by the automatic opening of a vent to the outside. This oncoming pressure squeezes all remaining air in the bag. The lid is then opened and the product removed. Chamber sealers are typically used for low-to-medium-volume packaging. This style of vacuum machine is also capable of sealing liquids due to equal pressure in the chamber and the bag eliminating the risk of the liquid being sucked out of the open edge of the bag.
+[https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-09/187f7a9564cbd509bb2e0a3da35e03e762783731/s-l1000.jpg](sealing machine)
 
 ### Double vacuum chamber machines
 
