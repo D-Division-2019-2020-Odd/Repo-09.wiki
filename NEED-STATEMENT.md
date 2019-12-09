@@ -67,7 +67,7 @@ Pickles
 Cheese (hard and soft)
 Candy and chocolate
 Any other packs that needs vacuum sealing, and the size of the pack is not too big.
-Automatic belt vacuum chamber machines
+![sealer](https://i.ytimg.com/vi/2kU7Fmqb7z4/maxresdefault.jpg)
 
 ### Automatic Belt Vacuum Chamber Machine.
  Automatic belt vacuum chamber machines offer vastly increased speed and automation and accommodate large products.
