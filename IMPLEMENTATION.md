@@ -18,7 +18,7 @@ SEALING
 
 
 
-CONTROL OF M<ACHINE
+CONTROL OF MACHINE
 ## 
 |sl no|part name|Material with which part is made up of|Discription about part|Quantity required|Fabrication process|cost|
 |-----|---------|--------------------------------------|----------------------|-----------------|-------------------|----|
@@ -46,14 +46,14 @@ WASTE DISPENSE
 
 |Sl no| Part name|Material with which part is made up of|Description about part|Quantity required|fabrication process|cost|
 |-----|----------|-------------------------------------|------------------------|------------------|-----------------|----|
-| 1   |Foam sheet|               -                |Length 2 ft -bredth 1.5ft                       |      1            |  Reservior     | 40₹|          
-| 3   |Jumper wire| using tin copper conductor                |                        |      5     | -                | 2₹|
-| 4   |Arduino board|         _                            |                        |      1             | -          |850₹|                                 
-| 5   |DC Motor(1)|             _                          |    12 volt,60 rpm                    |      1            | -             )|170₹|
+| 1   |Foam sheet|               -                |Length 1 ft -bredth 1ft                       |      1            |  -   | ₹40|          
+| 3   |Jumper wire| using tin copper conductor                |                        |      5     | -                | ₹2|
+| 4   |Arduino board(1)|         _                            |                        |      1             | -          |₹850|                                 
+| 5   |DC Motor(1)|             _                          |    12 volt,30 rpm                    |      1            | -             )|₹170|
 | 6   |Nicrome wire| Nickle and chromium              |                        |         2         |  -            |    |
-| 7   |Dummy Shaft| Nickle-chromium                                   |                    |      2            |   -              | 30₹
-| 8   | Adapter(3) |               _                     |    2 amp & 12 volt                   |      1           |                  |540₹ |
-| 9 |Servo motor(1)|                                     |    4.8 to 6 volts                   |         2        | 160             
+| 7   |Dummy Shaft| Nickle-chromium                                   |                    |      2            |   -              | ₹30
+| 8   | Adapter(3) |               _                     |    2 amp & 12 volt                   |      1           |                  |₹540 |
+| 9 |Servo motor(1)|                                     |    4.8 to 6 volts                   |         2        | ₹160             
 
-| 10|Vaccum pump(1)|           -                         |     3volt                   |        1         |-                 |217₹| 
-| 11 |Bluetooth(1)|                   |                             |          1        |     |300₹|
+| 10|Vaccum pump(1)|           -                         |     3volt                   |        1         |-                 |₹217| 
+| 11 |Bluetooth(1)|                   |                             |          1        |     |₹300|
