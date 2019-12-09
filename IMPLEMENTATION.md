@@ -3,13 +3,13 @@ SEALING
 ##
 |sl no|Part name|Material with which part is made up of|  Description about part|quantity required|fabrication process|cost|
 |-----|---------|---------------------------------------|----------------------|-----------------|-------------------|--
-|  1  |Fiber plate|     Fiber                           |Length-2ft Bredth 1.5ft|    1           |-         |40₹
-|  2  |Nicrome wire|   Nickle and chromium              |                       |     2          | - |       
-|  3  |Arduino|       -                                 |              -        |      1        | -|        
-|  4  |Dummy shaft|   Nickle-chromium                   |      -                |      2        |  -     |30₹|
+|  1  |Foam shhet|     Fiber                           |Length-2ft Bredth 1.5ft|     1            |-------       |₹40
+|  2  |Nicrome wire|   Nickle metal              |                       |     2          | - |       
+|  3  |Arduino|       -                                 |              -        |      1        | ₹900|        
+|  4  |Dummy shaft|   Acrylic shaft                   |      -                |      2        |  -     |₹30|
 |  5  |Servo motor|   -                                 |     4.8 to 6 volt     |      2        |  -|                
-|  6  |Vaccum Pump|       -                             |       3 volt          |      1        | -        |217₹|
-|  7  |Jumper wire|  using tin cuppor cunductor         |                       |      5        |-|  2₹|
+|  6  |Vaccum Pump|       -                             |       3 volt          |      1        | -        |200|
+|  7  |Jumper wire|  using tin copper cunductor         |                       |      5        |-|  2₹|
 
 
 ![aurdino](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-09/5ac0340402bdee8a2f8fa83ba85d980d2e13a8d2/IMG_20191023_223824%20(1).jpg)
@@ -18,11 +18,11 @@ SEALING
 
 
 
-INDICATION
+CONTROL OF M<ACHINE
 ## 
 |sl no|part name|Material with which part is made up of|Discription about part|Quantity required|Fabrication process|cost|
 |-----|---------|--------------------------------------|----------------------|-----------------|-------------------|----|
-|  1  |Bluetooth|        -                             |                       |      1          |   -|  300₹     |
+|  1  |Bluetooth module |        -                             |                       |      1          |   -|  ₹320    |
 
 ![aurdino](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-09/d1c940695c038f7663810b30fe377742464b2f95/IMG-20191023-WA0008%20(1).jpg)
 
