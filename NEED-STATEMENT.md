@@ -67,7 +67,7 @@ Pickles
 Cheese (hard and soft)
 Candy and chocolate
 Any other packs that needs vacuum sealing, and the size of the pack is not too big.
-![sealer](https://i.ytimg.com/vi/2kU7Fmqb7z4/maxresdefault.jpg)
+
 
 ### Automatic Belt Vacuum Chamber Machine.
  Automatic belt vacuum chamber machines offer vastly increased speed and automation and accommodate large products.
@@ -96,7 +96,7 @@ Pharmaceutical and medical products
 Coins / collectables
 Shelf life
 Depending on the product, atmosphere, temperature, and the barrier properties of the package, vacuum packaging extends the shelf life of many foods.[4][5] The shelf life of meats can be extended by vacuum packaging, particularly when used with modified atmosphere packaging.[6][7]
-![sealer](https://in.images.search.yahoo.com/images/view;_ylt=AwrwJUg4Yu5dpDwAXS.9HAx.;_ylu=X3oDMTI0bGtwcWRlBHNlYwNzcgRzbGsDaW1nBG9pZAMwZDEyZWFiZmJmYTJlMTRmNTZkYjk4YmU2YjBiOGYyYgRncG9zAzI0MQRpdANiaW5n?back=https%3A%2F%2Fin.images.search.yahoo.com%2Fsearch%2Fimages%3Fp%3Dsealing%2Bmachine%2Bfor%2Bplastic%2Bbags%26fr%3Dmcafee%26fr2%3Dpiv-web%26nost%3D1%26tab%3Dorganic%26ri%3D241&w=800&h=800&imgurl=ae01.alicdn.com%2Fkf%2FHTB1Ez0fKpXXXXakaXXXq6xXFXXXS%2F300mm-Hand-Impulse-Sealer-Heat-Seal-Machine-Poly-Plastic-Bag-Film-Sealing-PE-PP-sealing-machine.jpg&rurl=http%3A%2F%2Fwww.aliexpress.com%2Fitem%2F300mm-Hand-Impulse-Sealer-Heat-Seal-Machine-Poly-Plastic-Bag-Film-Sealing-PE-PP-sealing-machine%2F32678472856.html&size=89.2KB&name=300mm+Hand+Impulse+Sealer+Heat+Seal+Machine+Poly+Plastic+Bag+Film+...&p=sealing+machine+for+plastic+bags&oid=0d12eabfbfa2e14f56db98be6b0b8f2b&fr2=piv-web&fr=mcafee&tt=300mm+Hand+Impulse+Sealer+Heat+Seal+Machine+Poly+Plastic+Bag+Film+...&b=241&ni=21&no=241&ts=&tab=organic&sigr=14ftqicqu&sigb=143rvam1c&sigi=14km1j228&sigt=125td9pem&sign=125td9pem&.crumb=bXzXS6jpt5k&fr=mcafee&fr2=piv-web)
+![sealer](https://i.ytimg.com/vi/2kU7Fmqb7z4/maxresdefault.jpg)
 
 ### High barrier shrink vacuum bags
 The amount of shelf life enhanced by a vacuum bag is dependent on the structure in the material. A standard vacuum bag is composed of a PA/PE structure where PA is for puncture resistance and PE is for sealing. The high barrier category includes the usage of more layers focused on the prevention of oxygen permeability, and therefore shelf life protection. There are two materials used in high barrier structures, polyvinylidene chloride (PVDC) and ethylene vinyl alcohol (EVOH). Shelf life indication can be effectively measured by how many cubic centimeters of oxygen can permeate through 1 square meter of material over a 24-hour period. A standard PA/PE bag allows on average 100 cubic centimeters, PVDC allows on average over 10, and EVOH on average 1 cubic centimeter. Multi-layer structures allow the ability to use strong oxygen-barrier materials for enhanced shelf life protection. The PremiumPack structure is a good example of EVOH based high barrier shrink material.
