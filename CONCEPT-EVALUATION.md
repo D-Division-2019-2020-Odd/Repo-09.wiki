@@ -32,11 +32,11 @@
 | Design number  | Objective | Score given  |          Justification           | 
 |----------------|-----------|---------------|----------------------------------|
 |   1       |Automatic|   ++     | Complete automatic only to place the material to be sealed it will be and sent out|
-|           |portable |   ++     |it is provided with nichrome wire for heating, it has two sealers the temperory sealer and final sealer and also provided with IR sensor| 
+|           |Sealing |   ++     |it is provided with nichrome wire for heating, it has two sealers the temperory sealer and final sealer and also provided with IR sensor| 
 |           |User friendly| +|   It is user friendly and easy to manage|
-|           | Portable| -|In this machine is not portable because of heavy parts used |
+|           | portable| -|It is not easyily portable to other place |
 
 | Design number|Objective| score given |  Justification| 
-
-
-      
+|--------------|---------|--------------|--------------|
+|   2          | Automatic| +|   The machine is not completley automatic,it is semi automatic,as needs some human interaction |
+|              |Sealing| ++  |    
