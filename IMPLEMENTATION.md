@@ -59,3 +59,6 @@ WASTE DISPENSE
 | 11 |Bluetooth(1)|                   |                             |          1        |     |₹300|
 
 ![servo 22](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-09/c10d6f4879fb792ab00f9de82433e2f5bfcbc20f/IMG_20191209_225459.jpg)
+
+
+![dc](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-09/c10d6f4879fb792ab00f9de82433e2f5bfcbc20f/IMG_20191209_225459.jpg)
