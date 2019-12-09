@@ -26,8 +26,7 @@ The Shopkeeper is planning to automate the process of sealing in his shop to sea
 |         1) SEALING     |prodcuct is given manually  |
 |                        |heating coil heats and seals the product|
 |                        |removing air from products |
-|       2)INDICATION     |machine completes sealing|
-|                       
+|       2)INDICATION     |machine completes sealing|                     
 |       3)WASTE DISPENSE  |  removing extra left waste seal  |
 |                         |  products gets dispensed         |
 |                         |sealers are transferred to their original positions|
