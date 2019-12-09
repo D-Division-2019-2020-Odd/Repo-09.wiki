@@ -23,12 +23,10 @@ The Shopkeeper is planning to automate the process of sealing in his shop to sea
 
 |USER ACTION|SYSTEM ACTION|
 |-----------|-------------|
-|         1) SEALING          ||
-|brings packets towards machine          |prodcuct is given manually                    |
-|                                       
-|                                       |heating coil heats and seals the product|
-|                                       |removing air from products |
-|       2)INDICATION     |                 |
+|         1) SEALING          |        |prodcuct is given manually                    |
+|                                      |heating coil heats and seals the product|
+|                                      |removing air from products |
+|       2)INDICATION     |            
 | user collects sealed product                              |machine completes sealing|
 |                       |
 |       3)WASTE DISPENSE  |                |
