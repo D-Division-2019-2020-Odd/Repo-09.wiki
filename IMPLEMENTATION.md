@@ -18,13 +18,7 @@ SEALING
 ![autodesk](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-09/115cc26143868f12d1b9911e739c84e8cbc592f1/IMG_20191209_221509.jpg)
 
 
-CONTROL OF MACHINE
-## 
-|sl no|part name|Material with which part is made up of|Discription about part|Quantity required|Fabrication process|cost|
-|-----|---------|--------------------------------------|----------------------|-----------------|-------------------|----|
-|  1  |Bluetooth module |        -                             |                       |      1          |   -|  ₹320    |
 
-![aurdino](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-09/d1c940695c038f7663810b30fe377742464b2f95/IMG-20191023-WA0008%20(1).jpg)
 
 ![autodesk](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-09/966e0dfe9febaa46ca98c5bfdef9d1242027f1bd/IMG_20191209_221534.jpg)
 
@@ -56,7 +50,7 @@ WASTE DISPENSE
 | 8   | Adapter(3) |               _                     |    2 amp & 12 volt                   |      1           |                  |₹540 |
 | 9 |Servo motor(1)|                                     |    4.8 to 6 volts                   |         2        | ₹160             
 | 10|Vaccum pump(1)|           -                         |     3volt                   |        1         |-                 |₹217| 
-| 11 |Bluetooth(1)|                   |                             |          1        |     |₹300|
+
 
 ![servo 22](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-09/c10d6f4879fb792ab00f9de82433e2f5bfcbc20f/IMG_20191209_225459.jpg)
 
