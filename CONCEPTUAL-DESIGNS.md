@@ -111,5 +111,3 @@ The Shopkeeper is planning to automate the process of sealing in his shop to sea
 ![Design 3](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-09/9783a2e9b71ca8b622d5a88ca1a72092dc568c57/IMG_20190930_234718_1.jpg)
 
 
-
-### DESIGN 4
