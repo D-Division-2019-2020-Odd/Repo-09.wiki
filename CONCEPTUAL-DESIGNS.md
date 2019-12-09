@@ -43,7 +43,6 @@ The Shopkeeper is planning to automate the process of sealing in his shop to sea
 |SL.NO|     FUNCTIONS       |
 |-----|---------------------|
 |  1  |device  indication|
-
 |  2 |receive product   |
 |  3  |seal product      |
 |  4 |indication on completion|
