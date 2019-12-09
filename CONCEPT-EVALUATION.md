@@ -39,4 +39,6 @@
 | Design number|Objective| score given |  Justification| 
 |--------------|---------|--------------|--------------|
 |   2          | Automatic| +|   The machine is not completley automatic,it is semi automatic,as needs some human interaction |
-|              |Sealing| ++  |    
+|              |Sealing| ++  |    The machine contains with bottom sealer and top sealer |
+|              | User friendly| Machine is user friendly ,but needs the human interaction|
+|              | Portable| This machine is not easily portable,because of material |
