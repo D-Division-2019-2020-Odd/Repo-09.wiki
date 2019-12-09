@@ -45,7 +45,7 @@ Single chamber sealers require the entire product to be placed within the machin
 
 Double chamber vacuum packaging machine
 Double chamber sealers require the entire product to be placed in a plastic bag within the machine. Once the product is placed in the machine on the seal bar, the lid is closed and air is removed. Then a seal bar inside the chamber seals the product in the bag, after sealing the bag the chamber is refilled with air by the automatic opening of a vent to the outside. This oncoming pressure squeezes all remaining air in the bag. The lid is then opened and the product removed. Double chamber sealers are typically used for medium-volume packaging, and also have the capability to vacuum seal liquids. The lid generally swings from one side to another, increasing production speed over a single chamber model. Double chamber vacuum packaging machines generally have either spring-weighted lids or fully automatic lids.
-
+[https://github.com/D-Division-2019-2020-Odd/Repo-09/commit/45c52daf742cd0c5c7066ebe8cc1254d815c161e#diff-ca349716f59d80b3fe1fac531cf766d9](sealing)
 Double chamber vacuum packaging machines are commonly used for:
 
 Fresh meat
