@@ -60,5 +60,4 @@ WASTE DISPENSE
 
 ![servo 22](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-09/c10d6f4879fb792ab00f9de82433e2f5bfcbc20f/IMG_20191209_225459.jpg)
 
-
-![dc](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-09/c10d6f4879fb792ab00f9de82433e2f5bfcbc20f/IMG_20191209_225459.jpg)
+![dc](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-09/f503a85d0d57b68b3b9f9e3b6a41e1934a26396d/IMG_20191209_225358.jpg)
