@@ -57,4 +57,6 @@ WASTE DISPENSE
 | 9 |Servo motor(1)|                                     |    4.8 to 6 volts                   |         2        | ₹160             
 | 10|Vaccum pump(1)|           -                         |     3volt                   |        1         |-                 |₹217| 
 | 11 |Bluetooth(1)|                   |                             |          1        |     |₹300|
+
+
 ![servo_22](https://mail.google.com/mail/u/0?ui=2&ik=2d58e3a02b&attid=0.1&permmsgid=msg-f:1652463969370671320&th=16eebb399a7888d8&view=att&disp=safe&realattid=16eebb1afdfc88a6691)
