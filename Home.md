@@ -19,39 +19,21 @@
 The Shopkeeper needs a Automated sealing machine to seal the product in his shop. A typical Sealing machine is required which can seal plastic.
 
  
+## VACUUM PACKAGING
 
+Vacuum packing is a method of packaging that removes air from the package prior to sealing. This method involves (manually or automatically) placing items in a plastic film package, removing air from inside, and sealing the package.[1] Shrink film is sometimes used to have a tight fit to the contents. The intent of vacuum packing is usually to remove oxygen from the container to extend the shelf life of foods and, with flexible package forms, to reduce the volume of the contents and package.[2]
 
-##  Background Research
+Vacuum packing reduces atmospheric oxygen, limiting the growth of aerobic bacteria or fungi, and preventing the evaporation of volatile components. It is also commonly used to store dry foods over a long period of time, such as cereals, nuts, cured meats, cheese, smoked fish, coffee, and potato chips (crisps). On a more short term basis, vacuum packing can also be used to store fresh foods, such as vegetables, meats, and liquids, because it inhibits bacterial growth.
 
-The background research for this project occurred in three stages. We first
-researched preexisting designs to gain an understanding of commercially available box-
-folding solutions. After completing a preliminary design and determining the mechanism
-would be primarily linkage based, it became paramount to find a motor that would be
-able to drive the linkages and accurately pause at predetermined angle steps. The final
-stage occurred when it became obvious that the folding and loading processes must take
-place at different locations. This realization forced us to consider different conveying
-options to transport the partially folded boxes.
-Researching automated package assembling devices has opened our eyes to the
-reality that very few designs for complex box folding exist. To gain an understanding of
-solutions currently being implemented in industry, we have looked at box folding
-apparati by Kluge; in particular the Small Box Automated Folder/Gluer. This machine is
-designed to fold a box that most closely resembles the box the paperclip factory currently
-uses. We dissected the processes of this machine and analyzed each of them. When the
-process is broken down and analyzed on a process flow diagram, it’s easy to discern that
-the whole operation is just a combination of two folding methods, hook and plow. Hook
-folding is the simple process of using hooks, usually attached above the conveyor system,
-to catch on flaps of an unfolded box and force them in the opposite direction from which
-the stock is fed. Th the box held in place. The second technique, plow folding, is a
-process in which flaps are fed into a ramp and forced in the opposing direction. In this
-process the box needs to be held in place. This is done by plow shoes. This technique of
-box folding is usually reserved for large sections of the unfolded cardboard box or
-sections that need to be folded over each other.
+Vacuum packing greatly reduces the bulk of non-food items. For example, clothing and bedding can be stored in bags evacuated with a domestic vacuum cleaner or a dedicated vacuum sealer. This technique is sometimes used to compact household waste, for example where a charge is made for each full bag collected.
+
+Vacuum packaging products, using plastic bags, canisters, bottles, or mason jars, are available for home use.
+
+For delicate food items which might be crushed by the vacuum packing process (such as potato chips), an alternative is to replace the interior gas with nitrogen. This has the same effect of inhibiting deterioration due to the removal of oxygen.
 
 
 
 
-## REFERENCES-
-1. Norton, Robert L., Design of Machinery, McGraw Hill, 3rd Edition, 2005
 
 
 
