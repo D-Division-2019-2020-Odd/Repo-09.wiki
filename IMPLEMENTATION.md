@@ -58,5 +58,4 @@ WASTE DISPENSE
 | 10|Vaccum pump(1)|           -                         |     3volt                   |        1         |-                 |₹217| 
 | 11 |Bluetooth(1)|                   |                             |          1        |     |₹300|
 
-
-![servo_22](https://mail.google.com/mail/u/0?ui=2&ik=2d58e3a02b&attid=0.1&permmsgid=msg-f:1652463969370671320&th=16eebb399a7888d8&view=att&disp=safe&realattid=16eebb1afdfc88a6691)
+![servo 22](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-09/c10d6f4879fb792ab00f9de82433e2f5bfcbc20f/IMG_20191209_225459.jpg)
