@@ -1,6 +1,7 @@
 ## INPUT PROBLEM DEFINITION -
 
-
+The Shopkeeper is planning to automate the process of sealing in his shop to seal product.Typically sealing is done for 
+ plastic cover.The machine should be  automatic ,it should be user friendly and can be used by common people,and the machine should be portable which can be transported easily from place to place,the machine should be able to seal packets of required size. The size of the machine should be 1 ft/1 ft/20cm,the cost of the machine should be rupees 2000,the size of packets that needs to be sealed should be of any size,the weight of machine should be 500gms.There should be a clear indication of sealing completion,the time taken by machine to seal single packet should be 1 minute,the machine sealing rate should be 1 packet per minute.
 
 *
 
@@ -23,13 +24,13 @@
 |USER ACTION|SYSTEM ACTION|
 |-----------|-------------|
 |         1) SEALING          ||
-|brings packets towards machine          |machine senses the product                    |
-|                                       |machine receives product|
+|brings packets towards machine          |prodcuct is given manually                    |
+|                                       
 |                                       |heating coil heats and seals the product|
 |                                       |removing air from products |
 |       2)INDICATION     |                 |
 | user collects sealed product                              |machine completes sealing|
-|                       |gives output as beeping sound on sealing completion|
+|                       |
 |       3)WASTE DISPENSE  |                |
 | user removes waste manually                      |  removing extra left waste seal  |
 |                         |  products gets dispensed         |
@@ -41,16 +42,16 @@
 ## FUNCTIONAL DECOMPOSITION CHART-
 |SL.NO|     FUNCTIONS       |
 |-----|---------------------|
-|  1  |device ON/OFF indication|
-|  2  |sense product     |
-|  3  |receive product   |
-|  4  |seal product      |
-|  5  |indication on completion|
-|  6  |heat coil        |
-|  7  |waste collection |
-|  8  |remove air       |
-|  9  |temperory sealing product|
-|  10 |dispense product |
+|  1  |device  indication|
+
+|  2 |receive product   |
+|  3  |seal product      |
+|  4 |indication on completion|
+|  5  |heat coil        |
+|  6  |waste collection |
+|  7  |remove air       |
+|  8  |temperory sealing product|
+|  9 |dispense product |
 
 
 ## FUNCTION TREE-
