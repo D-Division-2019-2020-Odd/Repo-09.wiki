@@ -35,7 +35,8 @@
 |           |portable |   ++     |it is provided with nichrome wire for heating, it has two sealers the temperory sealer and final sealer and also provided with IR sensor| 
 |           |User friendly| +|   It is user friendly and easy to manage|
 |           | Portable| -|In this machine is not portable because of heavy parts used |
-|--------------------------------------------------------------------------------------|
+
+| Design number|Objective| score given |  Justification| 
 
 
       
